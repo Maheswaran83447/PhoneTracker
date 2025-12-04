@@ -1,38 +1,28 @@
 # Phone Tracker App# 📍 Phone Tracker App
 
-
-
 A consent-based phone tracking application built with React Native (Expo) and Node.js backend.A consent-based location sharing system with a mobile app (Expo/React Native) and web dashboard.
 
-
-
 ## Features## 📁 Project Structure
-
-
 
 - 📱 Real-time GPS location tracking```
 
 - 🗺️ Interactive map view with device locationsPhoneTracker/
 
-- 🔐 Admin dashboard with password protection├── backend/          # Node.js server (stores locations)
+- 🔐 Admin dashboard with password protection├── backend/ # Node.js server (stores locations)
 
-- 📍 Background location tracking├── mobile-app/       # Expo React Native app (install on phones)
+- 📍 Background location tracking├── mobile-app/ # Expo React Native app (install on phones)
 
-- ✅ Device registration and management└── dashboard/        # Web dashboard (view all locations)
+- ✅ Device registration and management└── dashboard/ # Web dashboard (view all locations)
 
 - 🗑️ Delete tracked devices```
 
-
-
 ## Tech Stack## 🚀 Quick Start
 
-
-
-**Backend:** Node.js, Express.js, SQLite  ### Step 1: Start the Backend Server
+**Backend:** Node.js, Express.js, SQLite ### Step 1: Start the Backend Server
 
 **Mobile:** React Native, Expo SDK 54, expo-location, react-native-webview
 
-```bash
+````bash
 
 ## Quick Startcd backend
 
@@ -62,19 +52,19 @@ npm installipconfig getifaddr en0
 
 npx expo start```
 
-```
+````
 
 **Windows:**
 
 ## Building APK
 
-```bash```bash
+`bash`bash
 
 cd mobile-appipconfig
 
 eas build -p android --profile preview```
 
-```
+````
 
 Look for IPv4 Address (e.g., `192.168.1.100`)
 
@@ -90,7 +80,7 @@ MITcd mobile-app
 
 npm install
 npx expo start
-```
+````
 
 Scan the QR code with **Expo Go** app on your phone.
 
