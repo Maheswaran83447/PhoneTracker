@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "Phone Tracker",
+    "slug": "phone-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.phonetracker.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "This app needs access to your location to share it with your family/friends.",
+        "NSLocationAlwaysUsageDescription": "This app needs background location access to keep your family/friends updated on your location.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "This app needs location access to share your location with your family/friends.",
+        "UIBackgroundModes": ["location"]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.phonetracker.app",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE"
+      ],
+      "usesCleartextTraffic": true,
+      "networkSecurityConfig": "./android-network-security-config.xml"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow Phone Tracker to use your location to share with family/friends.",
+          "locationAlwaysPermission": "Allow Phone Tracker to use your location in the background.",
+          "locationWhenInUsePermission": "Allow Phone Tracker to use your location."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "dd121f0e-9a01-42bc-be6c-8a40ac52477b"
+      }
+    }
+  }
+}

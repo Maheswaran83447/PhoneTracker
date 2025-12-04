@@ -1,0 +1,6 @@
+Library/
+*.cache
+*.log
+node_modules/
+.expo/
+.git/
